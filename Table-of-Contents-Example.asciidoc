@@ -14,5 +14,5 @@ Some entry line for `Sub-Header 1 for Header 2`
 ### Sub-Header 2 for `Header 2`
 Some entry line for `Sub-Header 2 for Header 2`
 
-## header 3
-Some entry line for `header 3`
+## Header 3
+Some entry line for `Header 3`
