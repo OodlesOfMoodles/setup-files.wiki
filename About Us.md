@@ -1,7 +1,5 @@
 
-# About Us
-
-## Vision Statement
+# Vision Statement
 To gain valuable experience practicing the Agile development process while making contributions to the Moodle open source project.
 
 ### Who we are
