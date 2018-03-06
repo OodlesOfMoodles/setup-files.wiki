@@ -8,11 +8,11 @@
 
 Please See:
 
-https://github.com/OodlesOfMoodles/setup-files/wiki/2.-Agile-Management-and-Jira#11-sprint-planning[Planned Meetings]
+https://github.com/OodlesOfMoodles/setup-files/wiki/Agile-Management-and-Jira#11-sprint-planning[Planned Meetings]
 
 ### Setting up Your Development Environment 
 
-Our setup documentation can be found https://github.com/OodlesOfMoodles/setup-files/wiki/3.-Virtual-Machine-Setup[here]
+Our setup documentation can be found https://github.com/OodlesOfMoodles/setup-files/wiki/Virtual-Machine-Setup[here]
 
 ### Branch Organization & Commiting
 
