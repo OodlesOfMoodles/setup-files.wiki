@@ -6,7 +6,7 @@
 
 ### Branch Organization & Commiting
 
-* Start by cloning the git@github.com:OodlesOfMoodles/moodle.git[OodlesOfMoodles Repository]
+* Start by cloning the OodlesOfMoodles Respository: +git@github.com:OodlesOfMoodles/moodle.git+
 * Update your local moodle clone to the latest upstream code. This is easiest if you have done `git remote add https://github.com/moodle/moodle.git upstream`, then you can do `git pull upstream` on the branches you're fixing.
 * Create a branch based on master (`git checkout master`, `git checkout -b MDL-12345_master`)
 * Apply your fix to your branch and commit it with an appropriate message (Start with the issue number and area affected)
