@@ -1,1 +1,1 @@
-Welcome to the setup-files wiki!
+Welcome to the OodlesOfMoodles Wiki.
