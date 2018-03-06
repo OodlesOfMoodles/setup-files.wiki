@@ -3,14 +3,14 @@
 | Team Member | - |
 |-------------------|------------------|
 | _**OodlesOfMoodles (Our team email)**_ |  |
-| ![](https://drive.google.com/uc?id=13BXeikfVeQjhAmssxOl16wqrzkp_lqhV) | Email: oodlesofmoodles1@gmail.com |
+| ![](https://drive.google.com/uc?id=13BXeikfVeQjhAmssxOl16wqrzkp_lqhV) | Email: oodlesofmoodles1@****.com |
 | _**Christopher Davis**_ |  |
-| ![](https://drive.google.com/uc?id=1dHBosmd5EuGPn7FsnM09ohe3oBPb6uzb) | Email: cjd2951@gmail.com |
+| ![](https://drive.google.com/uc?id=1dHBosmd5EuGPn7FsnM09ohe3oBPb6uzb) | Email: cjd2951@****.com |
 | _**Jesse Ritchey**_ |  |
-| ![](https://drive.google.com/uc?id=1Kb6WkXQMGjBafzH6UIukfSSN6feZ-gh7) | Email: jritchey@msudenver.edu |
+| ![](https://drive.google.com/uc?id=1Kb6WkXQMGjBafzH6UIukfSSN6feZ-gh7) | Email: jritchey@****.edu |
 | _**Donald Conyac III**_ |  |
-| ![](https://drive.google.com/uc?id=1d1EiGR3IEsVCqZYLQoGKE0TJlpokfN1c) | Email: dconyac@msudenver.edu |
+| ![](https://drive.google.com/uc?id=1d1EiGR3IEsVCqZYLQoGKE0TJlpokfN1c) | Email: dconyac@****.edu |
 | _**Ryan Hartman**_ |  |
-| ![](https://drive.google.com/uc?id=1bUDf4ib1WidWLIvV7pHnR6RpKreI8386) | Email: ryan.hartman1@gmail.com |
+| ![](https://drive.google.com/uc?id=1bUDf4ib1WidWLIvV7pHnR6RpKreI8386) | Email: ryan.hartman1@****.com |
 | _**Ian Merrill**_ |  |
-| ![](https://drive.google.com/uc?id=1whtC_KSC-FldKQT579ACqoRCkYGKlyhD) | Email: ian.merrill9@gmail.com |
+| ![](https://drive.google.com/uc?id=1whtC_KSC-FldKQT579ACqoRCkYGKlyhD) | Email: ian.merrill9@****.com |
