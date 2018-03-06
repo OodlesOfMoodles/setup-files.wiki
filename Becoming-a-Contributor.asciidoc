@@ -4,6 +4,12 @@
 
 # Table of Contents
 
+### Sprint Planning
+
+Please See:
+
+https://github.com/OodlesOfMoodles/setup-files/wiki/Communication#2-in-person-meetings[Planned Meetings]
+
 ### Branch Organization & Commiting
 
 * Start by cloning the OodlesOfMoodles Respository: `git@github.com:OodlesOfMoodles/moodle.git`
@@ -23,13 +29,9 @@
     git rebase upstream/master
     git push --force origin MDL-12345_master (where origin is your remote github repository)
 
-### Sprint Planning
-
-Please See:
-
-https://github.com/OodlesOfMoodles/setup-files/wiki/Communication#2-in-person-meetings[Planned Meetings]
-
 ### Working Tickets
+
+We adhere to the Moodle coding guidlines which can be found https://docs.moodle.org/dev/Coding_style[here]
 
 ### Creating a Jira Issue
 
