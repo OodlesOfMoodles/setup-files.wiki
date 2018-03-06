@@ -6,6 +6,8 @@
 
 [Custom php.ini files for Moodle](https://docs.moodle.org/20/en/Installing_Moodle/Creating_custom_php.ini_files#Moodle_specific_php.ini_settings)
 
+[PHP settings for Moodle](https://docs.moodle.org/20/en/PHP_settings_by_Moodle_version)
+
 [Coding Style](https://docs.moodle.org/dev/Coding_style)
 
 [Git with Moodle](https://docs.moodle.org/dev/Git_for_developers)
