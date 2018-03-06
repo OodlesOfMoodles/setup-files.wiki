@@ -38,4 +38,5 @@ Our setup documentation can be found https://github.com/OodlesOfMoodles/setup-fi
 * Once you have the repository configured pick a ticket from our https://oodlesofmoodles.atlassian.net/secure/RapidBoard.jspa?rapidView=1&projectKey=OOD&view=planning.nodetail[Issue Tracker] for the current Sprint
 * Move the ticket to "In Progress" and don't forget to track time.
 * We adhere to the Moodle coding guidlines which can be found https://docs.moodle.org/dev/Coding_style[here]
+* Upon completion create a comment of the pull request on the ticket and move it to "Done".
 
