@@ -18,13 +18,10 @@
 * Set "Pull Master Diff URL" to the GitHub URL that shows your branch diffed against moodle's master branch.  If you've done this right, viewing your branch on GitHub should give you this link.  Otherwise, it's something like https://github.com/moodle/moodle/compare/master...ChocLawrence:MDL-12345_master or https://github.com/moodle/moodle/compare/MOODLE_30_STABLE...ChocLawrence:MDL-12345_30_STABLE
 * At some point, you may get a message saying the upstream branch has been updated and you should rebase.  In this case, you want to do something like:
 
-    `git fetch upstream`
-
-    `git checkout MDL-12345_master`
-
-    `git rebase upstream/master`
-
-    `git push --force origin MDL-12345_master` (where origin is your remote github repository)
+    git fetch upstream
+    git checkout MDL-12345_master
+    git rebase upstream/master
+    git push --force origin MDL-12345_master (where origin is your remote github repository)
 
 ### Sprint Planning
 
