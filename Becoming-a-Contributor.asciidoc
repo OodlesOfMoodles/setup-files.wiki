@@ -23,9 +23,6 @@ Our setup documentation can be found https://github.com/OodlesOfMoodles/setup-fi
 * Push your branch to github
 * If you want to apply the fix to stable releases too, create a new branch for each (e.g. `git checkout MOODLE_30_STABLE`, `git checkout -b MDL-12345_30_STABLE`), cherry pick your change (git cherry-pick --no-commit MDL-12345_master), make any changes necessary and commit.
 * Push your additional branch to github
-* On the tracker issue, set the "Pull from Repository" to your GitHub repository (e.g https://github.com/ChocLawrence/moodle.git)
-* Set "Pull master branch" to "MDL-12345_master"
-* Set "Pull Master Diff URL" to the GitHub URL that shows your branch diffed against moodle's master branch.  If you've done this right, viewing your branch on GitHub should give you this link.  Otherwise, it's something like https://github.com/moodle/moodle/compare/master...ChocLawrence:MDL-12345_master or https://github.com/moodle/moodle/compare/MOODLE_30_STABLE...ChocLawrence:MDL-12345_30_STABLE
 * At some point, you may get a message saying the upstream branch has been updated and you should rebase.  In this case, you want to do something like:
 
     git fetch upstream
