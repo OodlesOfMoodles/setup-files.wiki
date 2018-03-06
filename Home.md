@@ -1,10 +1,10 @@
-[1. Vision Statment / About-Us](https://github.com/OodlesOfMoodles/setup-files/wiki/About-Us)
+[1. Vision Statment / About-Us](https://github.com/OodlesOfMoodles/setup-files/wiki/Vision-Statement-&-About-Us)
 
 [2. Contact-Us](https://github.com/OodlesOfMoodles/setup-files/wiki/Contact-Us)
 
 [3. Becoming a Contributor](https://github.com/OodlesOfMoodles/setup-files/wiki/Becoming-a-Contributor)
 
-[3. Our Process](https://github.com/OodlesOfMoodles/setup-files/wiki/Agile-Management-and-Jira)
+[3. Our Process](https://github.com/OodlesOfMoodles/setup-files/wiki/Our-Process)
 
 [4. Communication](https://github.com/OodlesOfMoodles/setup-files/wiki/Communication)
 
