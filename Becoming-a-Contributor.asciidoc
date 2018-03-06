@@ -27,7 +27,7 @@
 
 Please See:
 
-https://github.com/OodlesOfMoodles/setup-files/wiki/4.-Communication#21-scrum-meetings[Planned Meetings]
+https://github.com/OodlesOfMoodles/setup-files/wiki/Communication#2-in-person-meetings[Planned Meetings]
 
 ### Working Tickets
 
