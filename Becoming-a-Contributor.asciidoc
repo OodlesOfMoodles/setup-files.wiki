@@ -39,5 +39,3 @@ Our setup documentation can be found https://github.com/OodlesOfMoodles/setup-fi
 * Move the ticket to "In Progress" and don't forget to track time.
 * We adhere to the Moodle coding guidlines which can be found https://docs.moodle.org/dev/Coding_style[here]
 
-### Creating a Jira Issue
-
