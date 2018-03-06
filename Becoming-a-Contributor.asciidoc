@@ -8,7 +8,11 @@
 
 Please See:
 
-https://github.com/OodlesOfMoodles/setup-files/wiki/Communication#2-in-person-meetings[Planned Meetings]
+https://github.com/OodlesOfMoodles/setup-files/wiki/2.-Agile-Management-and-Jira#11-sprint-planning[Planned Meetings]
+
+### Setting up Your Development Environment 
+
+Our setup documentation can be found https://github.com/OodlesOfMoodles/setup-files/wiki/3.-Virtual-Machine-Setup[here]
 
 ### Branch Organization & Commiting
 
@@ -31,7 +35,9 @@ https://github.com/OodlesOfMoodles/setup-files/wiki/Communication#2-in-person-me
 
 ### Working Tickets
 
-We adhere to the Moodle coding guidlines which can be found https://docs.moodle.org/dev/Coding_style[here]
+* Once you have the repository configured pick a ticket from our https://oodlesofmoodles.atlassian.net/secure/RapidBoard.jspa?rapidView=1&projectKey=OOD&view=planning.nodetail[Issue Tracker] for the current Sprint
+* Move the ticket to "In Progress" and don't forget to track time.
+* We adhere to the Moodle coding guidlines which can be found https://docs.moodle.org/dev/Coding_style[here]
 
 ### Creating a Jira Issue
 
