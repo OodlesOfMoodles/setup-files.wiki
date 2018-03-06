@@ -2,7 +2,7 @@
 :toc-title:
 :toclevels: 99
 
-# Table of Contents
+# Quick Links
 
 ### Sprint Planning
 
