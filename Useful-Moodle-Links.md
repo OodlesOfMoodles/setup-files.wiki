@@ -2,9 +2,9 @@
 
 [Installing PHPUnit Via Composer](https://docs.moodle.org/dev/PHPUnit#Installation_of_PHPUnit_via_Composer)
 
-[Installing Moodle] (https://docs.moodle.org/34/en/Installing_Moodle#Software)
+[Installing Moodle](https://docs.moodle.org/34/en/Installing_Moodle#Software)
 
-[Custom php.ini files for Moodle] (https://docs.moodle.org/20/en/Installing_Moodle/Creating_custom_php.ini_files#Moodle_specific_php.ini_settings)
+[Custom php.ini files for Moodle](https://docs.moodle.org/20/en/Installing_Moodle/Creating_custom_php.ini_files#Moodle_specific_php.ini_settings)
 
 [Coding Style](https://docs.moodle.org/dev/Coding_style)
 
