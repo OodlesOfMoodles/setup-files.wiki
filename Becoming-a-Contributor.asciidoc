@@ -1,10 +1,3 @@
-:toc: 
-:toc-title:
-:toclevels: 99
-
-# Table of Contents
-
-
 ### Branch Organization & Commiting
 
 * Update your local moodle clone to the latest upstream code. This is easiest if you have done `git remote add https://github.com/moodle/moodle.git upstream`, then you can do `git pull upstream` on the branches you're fixing.
@@ -30,7 +23,7 @@
 
 Please See:
 
-[Planned Meetings](https://github.com/OodlesOfMoodles/setup-files/wiki/4.-Communication#21-scrum-meetings)
+https://github.com/OodlesOfMoodles/setup-files/wiki/4.-Communication#21-scrum-meetings[Planned Meetings]
 
 ### Working Tickets
 
