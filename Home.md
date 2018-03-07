@@ -12,3 +12,4 @@
 
 [6. Virtual Machine Setup](https://github.com/OodlesOfMoodles/setup-files/wiki/Virtual-Machine-Setup)
 
+[7. OodlesOfMoodles Quick Links](https://github.com/OodlesOfMoodles/setup-files/wiki/OodlesOfMoodles-Quick-Links)
