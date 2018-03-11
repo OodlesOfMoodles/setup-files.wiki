@@ -8,7 +8,7 @@
 
 Please See:
 
-https://github.com/OodlesOfMoodles/setup-files/wiki/Agile-Management-and-Jira#11-sprint-planning[Planned Meetings]
+https://github.com/OodlesOfMoodles/setup-files/wiki/Our-Process#11-sprint-planning[Planned Meetings]
 
 ### Setting up Your Development Environment 
 
