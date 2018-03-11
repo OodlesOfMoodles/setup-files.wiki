@@ -14,7 +14,7 @@ We use Pointing Poker as a means of assigning story points. A useful site for do
 
 https://www.pointingpoker.com/[Pointing Poker] 
 
-_When planning we roughly estimate 1 story point to equal 1 man hour of work and use the Fibonacci sequence as a means of showing clear conceptual boundaries between point values_
+_When planning we roughly estimate 1 story point to equal 1 man hour of work and use the Fibonacci sequence as a means of showing clear conceptual boundaries between work estimations_
 
 ### Setting up Your Development Environment 
 
