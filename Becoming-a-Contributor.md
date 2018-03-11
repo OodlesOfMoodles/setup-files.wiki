@@ -10,7 +10,7 @@ Our planned meeting time can be found at:
 
 https://github.com/OodlesOfMoodles/setup-files/wiki/Our-Process#11-sprint-planning[Planned Meetings]
 
-**When planning we roughly estimate 1 story point to equal 1 man hour of work.**
+_When planning we roughly estimate 1 story point to equal 1 man hour of work._
 
 ### Setting up Your Development Environment 
 
