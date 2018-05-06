@@ -2,11 +2,11 @@
 
 ## 1. Scrum Agile
 ### 1.1 Sprint Planning
-Unless otherwise specified OodlesOfMoodles convenes for sprint planning on the second and fourth weekend of every month via Google Hangouts (link?)<br>
+Unless otherwise specified OodlesOfMoodles convenes for sprint planning on the second and fourth weekend of every month via Google Hangouts.<br>
 Supplemental planning takes place the following Tuesday in AES285 at MSU Denver if deemed necessary.
 
 ### 1.2 Scrum Meetings
-Meetings are held on Tuesday and Thursdays in AES285 at MSU Denver, and the first and third weekend of every month on Google Hangouts unless otherwise specified. During this time we review the progress of our current sprint.
+Meetings are held on Tuesday and Thursdays in AES285 at MSU Denver from 4pm to 6pm, and during the weekend, as discussed on Thursday meetings on Google Hangouts unless otherwise specified. During this time we review the progress of our current sprint.
 
 ## 2. Jira
 ### 2.1 What is Jira
